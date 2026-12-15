@@ -1,5 +1,5 @@
 const grid = document.querySelector("#course-card-grid");
-const progressKey = "kodovyi-sad-course-progress-v3";
+const progressKey = "kodovyi-sad-course-progress-v4";
 
 function readProgress() {
   try { return JSON.parse(localStorage.getItem(progressKey) || "{}") || {}; }

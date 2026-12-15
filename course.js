@@ -1,6 +1,6 @@
 const courseId = new URLSearchParams(location.search).get("course");
 const course = COURSE_DATA.find((item) => item.id === courseId) || COURSE_DATA[0];
-const progressKey = "kodovyi-sad-course-progress-v3";
+const progressKey = "kodovyi-sad-course-progress-v4";
 let progress = readProgress();
 let selectedLesson = 0;
 
@@ -117,6 +117,9 @@ function renderLesson() {
     `<article><h4>${escapeText(name)}</h4><p>${escapeText(description)}</p></article>`
   ).join("");
   document.querySelector("#lesson-example").textContent = lesson.code;
+  const output = document.querySelector("#program-output");
+  output.hidden = !lesson.output;
+  document.querySelector("#lesson-output").textContent = lesson.output || "";
   document.querySelector("#lesson-task").textContent = lesson.task;
   document.querySelector("#lesson-solution").textContent = lesson.solution;
   document.querySelector("#lesson-hint").textContent = lesson.hint;

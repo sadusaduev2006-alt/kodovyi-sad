@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Курс — Кодовый сад</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="curriculum-builder.js" defer></script>
+    <script src="course.js" defer></script>
+  </head>
+  <body class="course-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Кодовый сад — на главную">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>кодовый<span class="brand-accent">сад</span></span>
+      </a>
+      <a class="header-cta" href="index.html">Все направления <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="course-shell page-wrap">
+      <aside class="course-program">
+        <div class="course-program-head">
+          <a class="back-link" href="index.html">← К направлениям</a>
+          <span class="course-program-icon" id="course-program-icon"></span>
+          <p class="eyebrow" id="course-program-kicker">ПОЛНЫЙ КУРС</p>
+          <h1 id="course-program-title"></h1>
+          <p id="course-program-intro"></p>
+          <div class="course-progress-box">
+            <div><span>Прогресс курса</span><strong id="course-progress-percent">0%</strong></div>
+            <div class="progress-track"><span id="course-progress-bar"></span></div>
+            <small id="course-progress-caption">0 уроков пройдено</small>
+          </div>
+        </div>
+        <nav class="module-navigation" id="module-navigation" aria-label="Модули курса"></nav>
+      </aside>
+      <section class="lesson-reader" aria-live="polite">
+        <div class="lesson-reader-toolbar">
+          <div><span class="lesson-breadcrumb" id="lesson-breadcrumb"></span><span class="lesson-count" id="lesson-count"></span></div>
+          <button class="complete-button" id="complete-lesson" type="button">Отметить пройденным</button>
+        </div>
+        <article class="lesson-reader-content">
+          <h2 id="lesson-title"></h2>
+          <p class="lesson-lead" id="lesson-lead"></p>
+          <section class="concept-section">
+            <h3>Разберём досконально</h3>
+            <div id="lesson-points"></div>
+          </section>
+          <section class="example-section">
+            <div class="code-section-head"><h3>Пример</h3><span id="example-language"></span></div>
+            <pre><code id="lesson-example"></code></pre>
+          </section>
+          <section class="practice-section">
+            <div class="practice-head"><span>Практическое задание</span><small>Попробуй решить до открытия ответа</small></div>
+            <p id="lesson-task"></p>
+            <details class="solution-block">
+              <summary>Получить решение</summary>
+              <pre><code id="lesson-solution"></code></pre>
+            </details>
+            <div class="lesson-hint"><b>Подсказка:</b> <span id="lesson-hint"></span></div>
+          </section>
+        </article>
+        <nav class="lesson-navigation">
+          <button id="previous-lesson" type="button">← Предыдущий урок</button>
+          <button id="next-lesson" class="lesson-next" type="button">Следующий урок →</button>
+        </nav>
+      </section>
+    </main>
+  </body>
+</html>

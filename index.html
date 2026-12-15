@@ -8,7 +8,7 @@
     <title>Кодовый сад — учись создавать</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="curriculum.js" defer></script>
+    <script src="curriculum-builder.js" defer></script>
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -37,7 +37,7 @@
           </div>
           <div class="hero-stats">
             <div><strong>4</strong><span>направления</span></div>
-            <div><strong id="total-lessons">70</strong><span>уроков в программе</span></div>
+            <div><strong id="total-lessons">448</strong><span>уроков в программе</span></div>
             <div><strong>0 → 1</strong><span>твой путь в код</span></div>
           </div>
         </div>
@@ -78,40 +78,12 @@
         </div>
       </section>
 
-      <section class="learning-section" id="courses">
-        <div class="page-wrap">
-          <div class="section-heading learning-heading">
-            <div><div class="eyebrow">ТВОЯ УЧЕБНАЯ ТЕПЛИЦА</div><h2>Выбери, что <span>вырастить.</span></h2></div>
-            <p>Каждый большой навык начинается с одного маленького урока.</p>
-          </div>
-          <div class="learning-layout">
-            <aside class="course-sidebar">
-              <div class="sidebar-title"><span>МОИ НАПРАВЛЕНИЯ</span><span class="course-count" id="course-count">04</span></div>
-              <div class="course-list" id="course-list" role="tablist" aria-label="Направления обучения"></div>
-              <div class="sidebar-progress">
-                <div class="progress-label"><span>Общий прогресс</span><b id="overall-percent">0%</b></div>
-                <div class="progress-track"><span id="overall-progress"></span></div>
-                <small id="overall-caption">Начни первый урок — и путь начнётся</small>
-              </div>
-              <div class="sidebar-tip"><span>✦</span><p><b>Маленький совет</b><br />Лучше 20 минут каждый день, чем целый день раз в месяц.</p></div>
-            </aside>
-            <section class="course-workspace" id="course-workspace" role="tabpanel" aria-label="Уроки курса">
-              <div class="course-topline">
-                <div class="course-heading">
-                  <span class="course-icon-large" id="course-icon"></span>
-                  <div><span class="course-kicker" id="course-kicker"></span><h3 id="course-title"></h3></div>
-                </div>
-                <div class="course-progress-summary"><span id="course-completion-label"></span><div class="progress-track"><span id="course-progress"></span></div></div>
-              </div>
-              <div class="course-body">
-                <div class="lesson-column">
-                  <div class="module-list" id="module-list"></div>
-                </div>
-                <article class="lesson-panel" id="lesson-panel" aria-live="polite"></article>
-              </div>
-            </section>
-          </div>
+      <section class="course-catalog page-wrap" id="courses">
+        <div class="section-heading learning-heading">
+          <div><div class="eyebrow">ВЫБЕРИ СВОЙ ПУТЬ</div><h2>Четыре языка.<br /><span>Одна цель.</span></h2></div>
+          <p>Полные курсы с последовательными модулями, практикой и готовыми решениями.</p>
         </div>
+        <div class="course-card-grid" id="course-card-grid"></div>
       </section>
 
       <section class="plans page-wrap" id="plans">

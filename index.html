@@ -8,6 +8,7 @@
     <title>Кодовый сад — учись создавать</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="curriculum.js" defer></script>
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -36,7 +37,7 @@
           </div>
           <div class="hero-stats">
             <div><strong>4</strong><span>направления</span></div>
-            <div><strong>36</strong><span>уроков в программе</span></div>
+            <div><strong id="total-lessons">70</strong><span>уроков в программе</span></div>
             <div><strong>0 → 1</strong><span>твой путь в код</span></div>
           </div>
         </div>
@@ -85,7 +86,7 @@
           </div>
           <div class="learning-layout">
             <aside class="course-sidebar">
-              <div class="sidebar-title"><span>МОИ НАПРАВЛЕНИЯ</span><span class="course-count">04</span></div>
+              <div class="sidebar-title"><span>МОИ НАПРАВЛЕНИЯ</span><span class="course-count" id="course-count">04</span></div>
               <div class="course-list" id="course-list" role="tablist" aria-label="Направления обучения"></div>
               <div class="sidebar-progress">
                 <div class="progress-label"><span>Общий прогресс</span><b id="overall-percent">0%</b></div>
